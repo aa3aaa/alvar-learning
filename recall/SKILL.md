@@ -27,6 +27,7 @@ Read before the first card:
 ## What to do
 
 - **Cards due** (from the hook's "Active recall status" context, or from reading `.alvar/recall.md`): offer a round with the picker in recall.md, "Offering a round".
+- **Round format**: if `LEARNER.md` says `Recall format: full questions`, a round is one full exam-style question per finished track, a True/False set, then the newest track's cards (recall.md, "Round format").
 - **Run directly** (`/recall`): skip the offer and start the round. If nothing is due, say when the next cards are due and offer an early review of the lowest-box cards.
 - **"Build my recall deck"**: card every locked node from the earlier session logs, as in recall.md, "Building the deck".
 - **No deck and no sessions yet**: say that cards are made as lessons lock in, and offer to start `teach`.

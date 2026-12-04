@@ -147,6 +147,23 @@ If the learner opened with a question or a pending lock-in answer, answer or gra
 - If `LEARNER.md` names a live lesson page, follow its rules in [learner-files.md](learner-files.md): the page shows only the current card (`stage: "recall"`, heading `Recall · card <i> of <k>`, the card's question in `check`, with fill-in fields where the answer is a table or code) and the last card's full result (question, answer, grade and correct idea) in `last_result`. `recall-log.md` is the record of the round. When the round ends, write the screen for whatever the learner returns to.
 - Then go back to what the learner originally asked for.
 
+## Round format: cards or full questions
+
+`LEARNER.md` can set the round format under "How I learn" (`Recall format: cards` or `Recall format: full questions`). Cards is the default and is everything above.
+
+**Full questions** is for exam preparation, when the learner wants as much full-question practice as possible. It changes what a round is:
+
+1. **One full exam-style question per finished track** (a track is a question type, such as dynamic programming or flow networks, whose full-answer step has been mastered). Each is fresh and unseen, in the paper's format and length, timed at the paper's minutes per mark, with exam conditions (open book if the exam is, no hints until the learner is done). Mark it part by part with the paper's own marking scheme, and say which sentence earned or lost each mark. Choose the question to hit that track's open watch items (from the session logs and maps), and rotate question shapes so the learner does not see the same pattern twice in a row.
+2. **A True/False set** in the paper's format (verdict word first, then a brief reason), mixing all finished tracks and aimed at past True/False misses.
+3. **Cards for the newest track only** (the one being learned now), one at a time, exactly as in "Running a round".
+
+Deck changes when a track finishes in this format:
+
+- Add one **full-question card** for the track (`kind` = `method`, `idea` = what a complete answer must contain). Keep it in box `1` and set `due` = study day + 1 after every round, whatever the grade, so it comes up every study day. (Do not invent a box value: the hook reads only `1`–`6`, `retired` and `paused`.)
+- Set the track's other cards to `paused`, and append `folded into <full-question card id>` to their history. They stay in the deck so the history is not lost.
+
+The learner may run the parts separately or later ("I'll do the warm-up tonight"). Log each full question in `recall-log.md` with its marks per part.
+
 ## Settings
 
 In `~/.alvar/settings.md` (all optional):
