@@ -28,7 +28,8 @@ Read, in order, before the first question:
 7. [references/discovery.md](references/discovery.md) — **the discovery style**: tagging nodes `truth` / `discover` / `step`, and switching a node to discovery when the learner is confused.
 8. [references/recall.md](references/recall.md) — **active recall**: a card for every locked node, and a recall round offered when cards are due.
 9. [references/mastery.md](references/mastery.md) — **mastery**: a node is finished only on one clean, unaided answer; after a miss the learner fixes the answer in place, then answers a fresh question.
-10. `.alvar/LEARNER.md` if it exists (else offer `learn-profile` or write a stub from [assets/LEARNER.md](assets/LEARNER.md) after 3–5 questions)
+10. [references/exam-sheet.md](references/exam-sheet.md) — **the exam sheet**: the learner's open-book reference, built from their own reworded answers (worked examples, not templates), with an HTML copy for reading.
+11. `.alvar/LEARNER.md` if it exists (else offer `learn-profile` or write a stub from [assets/LEARNER.md](assets/LEARNER.md) after 3–5 questions)
 
 If `probe`, `learn-visual`, `learn-verify`, or `recall` are installed, use them for those jobs. If not, follow the same protocols inline. Prep, verification, diagrams and session summaries run as separate agents when the harness can start them; see agents.md.
 
